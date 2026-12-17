@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mes fiches</title>
+  <meta name="theme-color" content="#F7F1E3">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Mes fiches">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 id="titre">Mes fiches</h1>
+    <button id="btn-ecouter" class="btn-rond" type="button" aria-label="Écouter cet écran">
+      <span aria-hidden="true">🔊</span><span class="mini">Écouter</span>
+    </button>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Navigation principale">
+    <a href="#/accueil" data-tab="accueil"><span aria-hidden="true">🏠</span>Accueil</a>
+    <a href="#/reviser" data-tab="reviser"><span aria-hidden="true">🧠</span>Réviser</a>
+    <a href="#/fiches" data-tab="fiches"><span aria-hidden="true">🗂️</span>Fiches</a>
+    <a href="#/agenda" data-tab="agenda"><span aria-hidden="true">📅</span>Agenda</a>
+    <a href="#/reglages" data-tab="reglages"><span aria-hidden="true">⚙️</span>Réglages</a>
+  </nav>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
